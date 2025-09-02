@@ -110,7 +110,7 @@ dependencies = [
     "google-auth-httplib2",
     "google-auth-oauthlib",
 
-    
+
 
     "googleapis-common-protos==1.63.2",
     "google-cloud-storage==2.19.0",
@@ -122,7 +122,7 @@ dependencies = [
 
     "firecrawl-py==1.12.0",
     "tencentcloud-sdk-python==3.0.1336",
-    
+
     "oracledb>=3.2.0",
     "posthog==5.4.0",
 
@@ -201,5 +201,7 @@ ignore-words-list = 'ans'
 
 [dependency-groups]
 dev = [
+    "pre-commit>=4.3.0",
     "pytest-asyncio>=1.0.0",
+    "ruff>=0.12.8",
 ]
