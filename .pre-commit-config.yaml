@@ -9,7 +9,7 @@ repos:
       - id: trailing-whitespace
 
   - repo: https://github.com/astral-sh/uv-pre-commit
-    rev: 0.8.9
+    rev: 0.8.14
     hooks:
       # Ensure the lockfile is up-to-date
       - id: uv-lock
@@ -18,8 +18,7 @@ repos:
         args: ["--output-file=backend/requirements.txt"]
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    # Ruff version.
-    rev: v0.12.8
+    rev: v0.12.11
     hooks:
       # Run the formatter.
       - id: ruff-format
