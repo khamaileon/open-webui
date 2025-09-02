@@ -718,7 +718,6 @@ async def delete_file_by_id(id: str, user=Depends(get_verified_user)):
         or user.role == "admin"
         or has_access_to_file(id, "write", user)
     ):
-
         result = Files.delete_file_by_id(id)
         if result:
             try:

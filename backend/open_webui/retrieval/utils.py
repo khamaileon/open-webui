@@ -190,7 +190,7 @@ def query_doc_with_hybrid_search(
 
         log.info(
             "query_doc_with_hybrid_search:result "
-            + f'{result["metadatas"]} {result["distances"]}'
+            + f"{result['metadatas']} {result['distances']}"
         )
         return result
     except Exception as e:
@@ -587,7 +587,6 @@ def get_sources_from_items(
                     user.role == "admin"
                     or has_access(user.id, "read", knowledge_base.access_control)
                 ):
-
                     file_ids = knowledge_base.data.get("file_ids", [])
 
                     documents = []
